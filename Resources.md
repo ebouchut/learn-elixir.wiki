@@ -5,7 +5,7 @@ Books
 -----
 
 * [Programming Elixir](https://pragprog.com/book/elixir16/programming-elixir-1-6), by Dave Thomas ⭐️ 
-* [Elixir in Action](https://www.manning.com/books/elixir-in-action-second-edition) ⭐️ 
+* [Elixir in Action, 2nd edition](https://www.manning.com/books/elixir-in-action-second-edition), by Saša Jurić ⭐️ 
 
 
 Links
