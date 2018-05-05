@@ -1,5 +1,5 @@
-Resources
-===========================================================
+Elixir Resources
+================
 
 Books, Blog Posts, Videos, Talks and Tutorials about Elixir.
 
