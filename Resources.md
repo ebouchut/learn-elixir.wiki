@@ -10,6 +10,12 @@ Books
 * ⭐️[Elixir in Action, 2nd edition](https://www.manning.com/books/elixir-in-action-second-edition), by Saša Jurić 
 
 
+Courses
+-------
+
+* [Elixir for Programmers](https://codestool.coding-gnome.com/courses/elixir-for-programmers), by Dave Thomas
+
+
 Links
 -----
 
