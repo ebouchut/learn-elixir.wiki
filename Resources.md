@@ -26,3 +26,4 @@ Podcasts
 ---------
 
 * [Elixir Fountain](http://elixirfountain.com/)
+* [Elixir Mix](https://devchat.tv/elixir-mix)
