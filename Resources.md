@@ -14,6 +14,7 @@ Courses
 -------
 
 * [Elixir for Programmers](https://codestool.coding-gnome.com/courses/elixir-for-programmers), by Dave Thomas
+* [Elixir School](https://elixirschool.com/)
 
 
 Links
